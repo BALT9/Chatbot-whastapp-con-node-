@@ -1,0 +1,11 @@
+{
+  "name": "base-mensajes",
+  "version": "1.0.0",
+  "description": "chatbot v1",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch src/index.js"
+  },
+  "author": "willy",
+  "license": "MIT"
+}
